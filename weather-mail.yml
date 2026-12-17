@@ -1,4 +1,4 @@
-ame: Weather and News Mail
+name: Weather and News Mail
 
 on:
   schedule:
